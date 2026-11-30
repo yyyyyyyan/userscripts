@@ -30,6 +30,11 @@ describe('commitlint config', () => {
     assert.equal(lint('build(deps): Bump the "dependencies" group with 3 updates'), 0);
   });
 
+  it("accepts Dependabot's capitalized security update titles", () => {
+    assert.equal(lint('build(deps): Bump minimatch and eslint'), 0);
+    assert.equal(lint('build(deps-dev): Bump minimatch from 10.2.6 to 11.0.9'), 0);
+  });
+
   it('still rejects other capitalized subjects and free-form titles', () => {
     assert.notEqual(lint('feat: Add an alarm sound'), 0);
     assert.notEqual(lint('build: Bump everything'), 0);
