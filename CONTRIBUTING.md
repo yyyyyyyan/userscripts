@@ -57,6 +57,7 @@ reads.
 
 1. Create `scripts/<slug>/<slug>.user.js`. The slug is permanent, so choose it
    with care.
+
 2. Start the metadata block with these keys, in this order:
    - `@name`
    - `@namespace yyyyyyyan/<slug>`
@@ -67,8 +68,10 @@ reads.
    - `@license GPL-3.0-or-later`
    - `@homepageURL https://github.com/yyyyyyyan/userscripts/tree/main/scripts/<slug>`
    - `@supportURL https://github.com/yyyyyyyan/userscripts/issues`
+
 3. Add `@match`, `@grant`, `@run-at` and `@noframes` as the script needs them.
    Keep `@grant` and `@match` minimal.
+
 4. End the block with the `@compatible` lines below, plus `@incompatible`
    lines where a browser or manager can't run the script. Align the values the
    way the `oxlint` rule `userscripts/align-attributes` requires.
@@ -79,6 +82,7 @@ reads.
    ```
 
 5. Never write `@downloadURL` or `@updateURL`.
+
 6. Write `scripts/<slug>/README.md` with these sections, in this order:
    1. A one or two sentence summary and a screenshot.
    2. **How to use**, as numbered steps.
@@ -91,12 +95,16 @@ reads.
 
    Use only Markdown that GitHub and Greasy Fork both render. That rules out
    alert boxes, `<picture>` and bare URLs. Images use relative or `https` links.
+
 7. Add a row for the script to the table in [PRIVACY.md](PRIVACY.md) and to the
    table in the root [README.md](README.md).
+
 8. Add the script to the **Script** dropdown in both issue forms in
    `.github/ISSUE_TEMPLATE/`, and add a `script: <slug>` rule to
    `.github/labeler.yml`. Create the label on GitHub if it doesn't exist yet.
+
 9. Add a smoke test in `tests/e2e/<slug>.spec.mjs`.
+
 10. Add at least one `added` changelog fragment that describes the script, as
     in [Describe your change](#describe-your-change). Its first release turns
     the fragments into the `1.0.0` section of a new `CHANGELOG.md`.
