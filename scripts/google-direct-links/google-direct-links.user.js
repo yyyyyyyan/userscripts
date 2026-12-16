@@ -34,8 +34,7 @@
     const url = URL.parse(link.href);
     if (!url || !['https:', 'http:'].includes(url.protocol)) return;
 
-    if (origins.has(url.origin)) {
-      if (url.pathname !== '/url') return;
+    if (origins.has(url.origin) && url.pathname === '/url') {
       const target = url.searchParams.get('url') || url.searchParams.get('q');
       const destination = target && URL.parse(target);
       if (!destination || !['https:', 'http:'].includes(destination.protocol)) return;
