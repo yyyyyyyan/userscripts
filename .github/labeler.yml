@@ -1,3 +1,7 @@
+'script: google-direct-links':
+  - changed-files:
+      - any-glob-to-any-file: 'scripts/google-direct-links/**'
+
 'script: per-site-light-dark-mode':
   - changed-files:
       - any-glob-to-any-file: 'scripts/per-site-light-dark-mode/**'

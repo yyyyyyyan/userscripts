@@ -7,6 +7,7 @@ body:
     attributes:
       label: Script
       options:
+        - Google Direct Links (google-direct-links)
         - Per-Site Light/Dark Mode (per-site-light-dark-mode)
         - Reload Until (reload-until)
     validations:

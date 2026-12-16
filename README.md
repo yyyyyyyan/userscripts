@@ -8,6 +8,7 @@ as it is released.
 
 | Script | What it does | Where it runs | Install |
 |---|---|---|---|
+| [Google Direct Links](scripts/google-direct-links/README.md) | Copies the destination URL when you copy a search result link. | Google Search | Coming soon |
 | [Per-Site Light/Dark Mode](scripts/per-site-light-dark-mode/README.md) | Asks each site for its own light or dark theme, remembered per site. | Every website | [Install][per-site] |
 | [Reload Until](scripts/reload-until/README.md) | Reloads a page until something appears or disappears, then raises an alarm. | Every website | [Install][reload-until] |
 
